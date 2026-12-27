@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css?family=Niconne&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Teko:300,400&display=swap');
+
+a{
+	color: white ;
+}
+
+p{
+	margin : 0;
+}
+
+section{
+	padding: 60px 0;
+}
+
+/*--Header-------------------------------------------------------*/
+
+header{
+	width: 100%;
+	height: 80vh;
+	background:linear-gradient(rgba(31,31,31,.10),rgba(31,31,31,.10)), url("../images/vichyb.jpg") center no-repeat;
+	background-size: cover;
+	position: relative;
+}
+
+
+/*--About us------------------------------------------------------*/
+
+.section-heading h4{
+	text-transform: uppercase;
+	color: black;
+	line-height: 0;
+	font-family: 'Teko', sans-serif;
+	font-weight: 300;
+	letter-spacing: 1px;
+}
+
+.section-heading h1{
+	font-family: 'Niconne', cursive;
+	color: #50e043;
+	margin-top: 25px;
+}
+
+.about .btn{
+	width: 150px;
+	color: #50e043 !important;
+	border: 1px solid #50e043;
+	transition: background-color 650ms;
+}
+
+.about .btn:hover{
+	color: #fff !important;
+	background-color: #50e043;
+}
+
+.img-about{
+	border-radius: 50px;
+	height: 100%;
+	width: 100%;
+}
+
+
+/*--livraison/remises/support------------------------------------------------------*/
+
+.menu{
+	background-color: #686868;
+}
+
+.livraison i{
+	color: #50e043;
+	font-size: 50px;
+}
+
+.livraison h1{
+	font-family: 'Teko', sans-serif;
+	font-size: 18px;
+	font-weight: 200;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.livraison p{
+	color: white;
+	font-size: 14px;
+}
+
+/*--Nos best sellers------------------------------------------------------*/
+
+
+.best h4{
+	margin-top: -70px;
+}
+
+.best .nos{
+	margin-top: -18px;
+}
+
+.card-body h1{
+	font-size: 25px;
+	letter-spacing: 1px;
+	font-family: 'Teko', sans-serif;
+	font-weight: 300px;
+}
+
+.card-body{
+	font-size: 16px;
+	color: black;
+}
+
+.best img{
+	border-radius: 50px;
+	box-shadow: 0px 0px 22px 5px black;
+	height: 60%;
+	width: 80%;
+}
+
+/*--Media queries------------------------------------------------------*/
+
+@media (min-width: 320px){
+	.btn{
+		width: 100px;
+	}
+
+	.img-about{
+		border-radius: 50px;
+		height: 100%;
+		width: 100%;
+		-webkit-box-shadow: 0px 0px 22px 3px #000000; 
+		box-shadow: 0px 0px 22px 3px #000000;
+	}
+}
+
+@media (min-width: 576px){
+	
+	.img-about{
+		border-radius: 50px;
+		height: 100%;
+		width: 100%;
+		-webkit-box-shadow: 0px 0px 22px 3px #000000; 
+		box-shadow: 0px 0px 22px 3px #000000;
+	}
+}
+
+@media (min-width: 768px){
+	.btn{
+		width: 150px;
+	}
+
+	.img-about{
+		border-radius: 50px;
+		height: 100%;
+		width: 100%;
+		-webkit-box-shadow: 0px 0px 22px 3px #000000; 
+		box-shadow: 0px 0px 22px 3px #000000;
+	}
+}
+
+@media (min-width: 992px){
+	
+	.img-about{
+		border-radius: 50px;
+		height: 80%;
+		width: 80%;
+		margin-left: 80px;
+		-webkit-box-shadow: 0px 0px 22px 3px #000000; 
+		box-shadow: 0px 0px 22px 3px #000000;
+	}
+}

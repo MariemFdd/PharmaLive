@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css?family=Niconne&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Teko:300,400&display=swap');
+
+a{
+	color: white;
+}
+
+p{
+	margin : 0;
+}
+
+section{
+	padding: 60px 0;
+}
+
+/*--------------------------------------------------------------Header------------------------------------------------------*/
+header{
+	width: 100%;
+	height: 80vh;
+	background: linear-gradient(rgba(31,31,31,.10),rgba(31,31,31,.10)), url("../images/uriagebebe.jpg") center no-repeat;
+	background-size: cover;
+	position: relative;
+}
+
+
+
+/*--------------------------------------------------------------Media queries------------------------------------------------------*/
+
+@media (min-width: 320px){
+	
+}
+
+@media (min-width: 576px){
+	
+}
+
+@media (min-width: 768px){
+
+}
+
+@media (min-width: 992px){
+
+
+}
+
+
+/***********************      it  Work 1         ********************/
+
+h2{
+	font-size: 50px;
+	letter-spacing: 1px;
+    color: #bf9b5d;
+	font-family: 'Niconne', cursive;
+    font-weight: 300px;
+    text-align: center;
+}
+
+.popular {
+	padding: 0rem 3.5rem;
+	margin-bottom: 5rem;
+}
+
+.single-item {
+	width: 20%;
+	margin-right: 1rem;
+	background: #fff;
+	border-radius: 5px;
+	color: #6a6b6d;
+}
+
+.single-item .img {
+	height: 230px;
+	background-size: cover;
+	background-repeat: no-repeat;
+    background-position: center;
+}
+
+.single-item .info {
+	padding: 1rem;
+}
+
+.single-item .info h3,
+.single-item .info p {
+	text-align: center;
+	margin-bottom: 1rem;
+}
+
+
+button{  
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+  background-color: red; 
+  border: none;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px 24px;
+}
+
+
+.price h4 {
+    font-size: 1.3rem;
+    text-align: center;
+	font-family: sans-serif;
+}
+
+@media only screen and (max-width: 768px) {
+	.single-item {
+		width: 50%;
+	}
+
+	.deals-carousel .single-item {
+		width: 100% !important;
+	}
+
+	.card-brand {
+		display: block;
+	}
+
+	.single-card {
+		margin-bottom: 1.5rem;
+	}
+}
+
+@media only screen and (max-width: 540px) {
+	.single-item {
+		width: 100%;
+	}
+
+}
